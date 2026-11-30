@@ -10,10 +10,10 @@
 #    provenance only (empty when cut from a bare commit). omarchy and
 #    omarchy-settings must always carry identical _tag/_commit/pkgver/sha256sums.
 pkgname='omarchy-settings'
-_tag='v4.5.0'
-_commit='a948d8a6871f446b335258c827648ac5f4e9428b'
-pkgver=4.5.0
-pkgrel=3
+_tag=''
+_commit='c3bc97e5a35245fc57e81048227e214a1ca64ee5'
+pkgver=4.6.0rc2
+pkgrel=1
 pkgdesc='Omarchy user defaults, /etc/skel content, fonts, plymouth theme, and support helpers'
 # Arch-specific because the shipped /etc tree is not the same on every
 # architecture for older sources: their zram and oomd drop-ins belong to the
@@ -133,7 +133,7 @@ if [[ -n "${OMARCHY_SRC:-}" ]]; then
   sha256sums=()
 else
   source=("omarchy::git+https://github.com/omacom/omarchy.git#commit=${_commit}")
-  sha256sums=('bf3220fcc7b9d883a86f1c59efd79ce675fe137cdbb1324e9785c3cc45d01de7')
+  sha256sums=('649c7cd00f3ddb1fae36040627273fdd381609b53a3e1f2749b2a8771e22f497')
 fi
 
 prepare() {
